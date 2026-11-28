@@ -20,15 +20,6 @@ I build backend systems and AI-powered products. For the last 3+ years I have de
 **Databases:** PostgreSQL, MySQL, MongoDB, Redis
 **Cloud and tools:** AWS, Docker, Git, GitHub Actions, Postman, Jira
 
-## Featured projects
-
-| Project | What it shows |
-| --- | --- |
-| [Project 1 name](https://github.com/NomanAijaz/REPO) | FastAPI + React app serving an ML model with Docker and CI. [One-line result.] |
-| [Project 2 name](https://github.com/NomanAijaz/REPO) | Microservices demo with Redis, Celery and a message queue. [One-line result.] |
-| [Project 3 name](https://github.com/NomanAijaz/REPO) | Medical-image annotation demo on open datasets using MONAI. [One-line result.] |
-
-More work: [nomanaijaz.com](https://www.nomanaijaz.com)
 
 ## Currently
 
